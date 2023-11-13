@@ -23,7 +23,7 @@ After you're all set up, you can install the NFSMW Unlimiter. Just follow the st
 		* **New Installation:** Starts a fresh installation of NFSMW Unlimiter. This option will add everything into the game **except** default neon and tire parts.
 		* **Continue Installation:** Lets you continue with the installation. This option will add the default **neon and tire parts**.
 		* **New Installation (No Profiles):** This option combines the first 2 into a single one. If you have no save profiles or you don't care about them getting corrupted customization records, choose this option.
-		* **Upgrade / Dirty Installation:** If you have used Unlimiter before and keep your existing configuration intact, choose this option. Note that this option will keep your existing config files intact. If you want to customize the new settings, you'll have to add them into your config files manually. Default files can be found in **Binary\scripts\UnlimiterData** to compare them with yours.
+		* **Upgrade / Dirty Installation:** If you have used Unlimiter before and keep your existing configuration intact, choose this option. Note that this option will keep your existing config files intact. If you want to customize the new settings, you'll have to add them into your config files manually. Default files can be found in **Binary\\scripts\\UnlimiterData** to compare them with yours.
 			> If you're unsure, choose **New Installation**.
 	7. Binary will ask if you want to install **vanilla wheels with NFSC-Style UV mapping**. They are required for tire customization.
 		* If you have another rims/tires mod installed, uncheck the box and tap/click OK.
@@ -62,7 +62,7 @@ After you're all set up, you can install the NFSMW Unlimiter. Just follow the st
 	8. Select **File > Save** from menu bar or press **Ctrl + S** to save the changes.
 	9. Quit the tool.
 
-4. (Optional) Edit the configuration files (NFSMWUnlimiterSettings.ini, \UnlimiterData\*.ini) as you like.
+4. (Optional) Edit the configuration files (NFSMWUnlimiterSettings.ini, \\UnlimiterData\\*.ini) as you like.
 	> If you have used the **Upgrade / Dirty Installation** option, it's a good time to **compare** your files with the **default** ones to add any missing option.
 
 5. You're good to go!
@@ -70,8 +70,8 @@ After you're all set up, you can install the NFSMW Unlimiter. Just follow the st
 # Notes
 
 * Please delete any instances of Mod Loader (d3d9.dll, modloader.ini, etc.). This script isn't compatible with Mod Loader. Having both ModLoader and Unlimiter **WILL cause issues**.
-* If your game is installed in a restricted directory (For example: C:\Program Files (x86)\EA GAMES\Need for Speed Most Wanted), Unlimiter may have hard time to read the configuration files. Please consider one of the options below so Unlimiter (and probably other script mods you have) will work properly:
+* If your game is installed in a restricted directory (For example: C:\\Program Files (x86)\\EA GAMES\\Need for Speed Most Wanted), Unlimiter may have hard time to read the configuration files. Please consider one of the options below so Unlimiter (and probably other script mods you have) will work properly:
 	> * Run your game as **administrator**.
-	> * **Move** your whole game installation to somewhere **unrestricted**. (Like, E:\Games\NFSMW)
+	> * **Move** your whole game installation to somewhere **unrestricted**. (Like, E:\\Games\\NFSMW)
 	> * **Take ownership** of your game directory. (Check out: https://www.intowindows.com/add-take-ownership-to-right-click-menu-in-windows-10/ )
-	> * Copy the configuration (*.ini) files into the **Virtual Store**. (%LOCALAPPDATA%\VirtualStore\Program Files (x86)\EA GAMES\Need for Speed Most Wanted\scripts(\UnlimiterData))
+	> * Copy the configuration (*.ini) files into the **Virtual Store**. (%LOCALAPPDATA%\\VirtualStore\\Program Files (x86)\\EA GAMES\\Need for Speed Most Wanted\\scripts(\\UnlimiterData))
