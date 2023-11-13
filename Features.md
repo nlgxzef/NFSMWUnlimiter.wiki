@@ -49,7 +49,7 @@ Since **v3**, Unlimiter allows more customization options for your car. It's hig
 > * Rims menu now has a **prompt** backported from NFS ProStreet to select the wheels you want to change the rims on.
 * Allows reverting to stock performance parts.
 * Adds custom attributes to allow even more customization options!
-> * To get more info, please check out **Modding with Unlimiter** section.
+> * To get more info, please check out **Modding with Unlimiter** page.
 
 ***
 
