@@ -33,7 +33,10 @@ Unlimiter makes some other improvements in the game code.
 * Makes custom gauges menu scroll properly when there are more than 10 colors in a category.
 * Enables some **Beta** features of the game if [Beta Content Mod](https://nfsmods.xyz/mod/1711) by **elaymm4** is installed.
 * Saves & loads your customization records as presets to work around wrong car parts issue when the car part database is modified. (Presitter)
-
+> * The game's own customization record format uses the **index** (order) of car parts in the database instead of their **hashes**. Because of this, the game will end up loading wrong parts when the car part database is altered by any external editor to add/remove car parts. (Binary, Ed, etc.)
+> * To work this issue around, Presitter **dumps** all the customization records as presets using the game's own format after a profile gets **saved**. The presets are named according to the customization record slot (`CUSTOMIZATION_RECORD_xx` (xx=00/74)) they use.
+> * Presitter also **loads** those customization records over after a profile gets **loaded**.
+> * The name **Presitter** is an abbreviation of **Preset Babysitter**.
 
 ***
 
