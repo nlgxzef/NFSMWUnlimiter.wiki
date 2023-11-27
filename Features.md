@@ -32,6 +32,7 @@ Unlimiter makes some other improvements in the game code.
 * Makes paint menu scroll properly when there are more than 80 colors in a category.
 * Makes custom gauges menu scroll properly when there are more than 10 colors in a category.
 * Enables some **Beta** features of the game if [Beta Content Mod](https://nfsmods.xyz/mod/1711) by **elaymm4** is installed.
+* Saves & loads your customization records as presets to work around wrong car parts issue when the car part database is modified. (Presitter)
 
 
 ***
