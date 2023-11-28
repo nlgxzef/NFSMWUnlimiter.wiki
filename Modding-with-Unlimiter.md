@@ -12,6 +12,8 @@ Car-specific configuration is done through **CARNAME**.ini and **_General**.ini.
 # Part Attributes
 NFSMW Unlimiter adds a bunch of part attributes (vanilla and custom) to allow more customization for your cars. Modders can add attributes to their parts via [Binary](https://www.github.com/NFSCO/Binary)'s Modder Mode.
 
+> Attributes marked with a **+** are custom and should get added by using **Add Custom Attribute** feature of Binary.
+
 ## Attributes you can add to the majority of car parts
 
 | Attribute Name | Custom? | Type | Description | Example |
@@ -49,8 +51,15 @@ These attributes are useful if you want to use different values per body kit ins
 
 ***
 
+### Interior (INTERIOR)
+Interior parts can replace the CARNAME_INTERIOR texture with anything else. 
+| Attribute Name | Custom? | Type | Description | Example |
+|---|---|---|---|---|
+| TEXTURE_NAME |  | Key | Sets the texture to replace the one used for the interior. Its normal map will also get replaced. | CARNAME_STYLE03_INTERIOR |
+***
+
 ### Attachments (ATTACHMENT0-9)
-Since Unlimiter v4, attachments can be used to add wheel offsets and replace textures using the general texture replacement texture of a car (utilized by most of the parts). 
+Since Unlimiter v4, attachments can be used to add wheel offsets and replace textures using the general texture replacement table of a car (utilized by most of the parts). 
 | Attribute Name | Custom? | Type | Description | Example |
 |---|---|---|---|---|
 | FRONT_TIRE_OFFSET | + | Floating | Adds offset (like spacers) to the front wheels. Adds up with Body Kits and other attachments. [meters] | 0.005 |
@@ -160,5 +169,3 @@ If any of the secondary color values are different, the neon will have a pulse l
 | Attribute Name | Custom? | Type | Description | Example |
 |---|---|---|---|---|
 | NUM_DECALS |  | Integer | Declares number of slots to install decals onto this decal dummy part. If not set, it's 1 for windows and quarter panels and 6 for doors. | 4 |
-
-> Attributes marked with a **+** are custom and should get added by using **Add Custom Attribute** feature of Binary.
